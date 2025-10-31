@@ -632,8 +632,8 @@
                 "type": "http",
                 "name": "Bearer Token Authentication",
                 "in": "header",
-                "bearerFormat": "Passport/Sanctum Token",
-                "scheme": "Bearer"
+                "bearerFormat": "Sanctum Token",
+                "scheme": "bearer"
             },
             "sanctum": {
                 "type": "apiKey",
